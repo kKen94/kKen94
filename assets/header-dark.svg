@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="232" viewBox="0 0 880 232">
+  <style>
+    svg { --canvas: #151b23; --border: #3d444d; --text: #f0f6fc; --muted: #9198a1; --bar: #0984e3; --keyword: #ff7b72; --call: #d2a8ff; --string: #a5d6ff; --type: #ffa657; }
+    text { fill: var(--text); }
+    .name, .role { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .name { font-size: 64px; font-weight: 700; letter-spacing: -1px; }
+    .role { font-size: 29px; fill: var(--muted); }
+    .code { font: 16px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .keyword { fill: var(--keyword); }
+    .call { fill: var(--call); }
+    .string { fill: var(--string); }
+    .type { fill: var(--type); }
+    .bar { fill: var(--bar); }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .bar { animation: load 2.4s ease-out both; }
+      .code text { animation: arrive 0.5s calc(var(--line) * 0.28s) ease-out both; }
+    }
+    @keyframes load {
+      from { transform: scaleX(0); }
+      45% { transform: scaleX(0.65); }
+      80% { transform: scaleX(0.88); }
+    }
+    @keyframes arrive {
+      from { opacity: 0.12; }
+    }
+  </style>
+
+  <clipPath id="card"><rect width="880" height="232" rx="12" /></clipPath>
+  <g clip-path="url(#card)">
+    <rect width="880" height="232" fill="var(--canvas)" />
+    <rect class="bar" width="880" height="4" />
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="231" rx="11.5" fill="none" stroke="var(--border)" />
+
+  <text class="name" x="38" y="103">Nicola Taddei</text>
+  <text class="role" x="41" y="150">Software architect,</text>
+  <text class="role" x="41" y="187">full stack developer</text>
+
+  <g class="code">
+    <text style="--line: 1" x="522" y="52"><tspan class="call">@JsonController</tspan>(<tspan class="string">'/playlists'</tspan>)</text>
+    <text style="--line: 2" x="522" y="76"><tspan class="keyword">export class</tspan> <tspan class="type">PlaylistController</tspan> {</text>
+    <text style="--line: 3" x="541" y="100"><tspan class="call">@Post</tspan>()</text>
+    <text style="--line: 4" x="541" y="124"><tspan class="call">create</tspan>(<tspan class="call">@Body</tspan>() mood: <tspan class="type">Mood</tspan>) {</text>
+    <text style="--line: 5" x="560" y="148"><tspan class="keyword">return</tspan> <tspan class="call">glide</tspan>(mood);</text>
+    <text style="--line: 6" x="541" y="172">}</text>
+    <text style="--line: 7" x="522" y="196">}</text>
+  </g>
+</svg>
