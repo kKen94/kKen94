@@ -7,6 +7,8 @@
 
 I'm a software architect and full stack developer from Italy, building for the web since 2016. I work in TypeScript from the browser to the cloud, and most of my job is keeping large codebases clean as they grow, with conventions that the build checks so that nobody has to remember them.
 
+My CV, with drawings you can play with, is at **[nicolataddei.dev](https://nicolataddei.dev)**.
+
 ### Open source
 
 | Package | What it does | npm |
