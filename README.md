@@ -24,6 +24,7 @@ The first three are maintained forks of the [TypeStack](https://github.com/types
 
 - [**Glissando**](https://github.com/kKen94/glissando): a playlist that glides from how you feel to how you want to feel, one song at a time. It runs entirely in the browser, and you can [try it](https://kken94.github.io/glissando/).
 - [**menu**](https://github.com/kKen94/menu): a recipe book and weekly meal planner, with an MCP server so that an assistant can write the recipes.
+- [**Bonplano**](https://github.com/kKen94/bonplano): plans an evening or a trip within your budget, with hidden gems and no ads. It has just started.
 
 ### What I work with
 
